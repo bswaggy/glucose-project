@@ -1,0 +1,13 @@
+# Python environment
+notebooks/.venv/
+
+# Dataset (public, download from Mendeley Data: https://data.mendeley.com/datasets/3hbcscwz44/1)
+data/
+
+# Local files
+*.zip
+.DS_Store
+.ipynb_checkpoints/
+
+# Private working notes
+HANDOFF_NOTES.md
